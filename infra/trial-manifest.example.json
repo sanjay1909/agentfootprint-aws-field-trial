@@ -1,0 +1,27 @@
+{
+  "trialId": "afp-aws-YYYYMMDD-001",
+  "owner": "replace-me",
+  "accountAlias": "disposable-sandbox",
+  "region": "us-east-1",
+  "costCeilingUsd": 25,
+  "cleanupDeadlineUtc": "YYYY-MM-DDTHH:mm:ssZ",
+  "versions": {
+    "agentfootprint": "9.46.2",
+    "awsSdk": "3.1111.0",
+    "node": "22"
+  },
+  "resources": {
+    "bedrockModelId": "",
+    "bedrockEmbeddingModelId": "",
+    "agentCoreMemoryId": "",
+    "agentCoreWorkloadName": "",
+    "agentCoreCredentialProviderName": "",
+    "agentCoreCodeInterpreterIdentifier": "aws.codeinterpreter.v1",
+    "s3ArtifactBucket": "",
+    "s3ArtifactPrefix": "",
+    "s3VectorBucket": "",
+    "s3VectorIndex": "",
+    "cloudWatchLogGroup": "",
+    "cloudWatchStreamPrefix": ""
+  }
+}

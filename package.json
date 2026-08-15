@@ -1,0 +1,32 @@
+{
+  "name": "agentfootprint-aws-local-trial",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline-first consumer trial for AgentFootprint AWS adapters.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "check": "npm run typecheck && npm test",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@aws-sdk/client-bedrock-agent-runtime": "3.1111.0",
+    "@aws-sdk/client-bedrock-agentcore": "3.1111.0",
+    "@aws-sdk/client-bedrock-runtime": "3.1111.0",
+    "@aws-sdk/client-cloudwatch-logs": "3.1111.0",
+    "@aws-sdk/client-s3": "3.1111.0",
+    "@aws-sdk/client-s3vectors": "3.1111.0",
+    "@aws-sdk/client-xray": "3.1111.0",
+    "agentfootprint": "9.46.2",
+    "footprintjs": "9.15.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "~5.9.3",
+    "vitest": "^4.1.5"
+  }
+}
